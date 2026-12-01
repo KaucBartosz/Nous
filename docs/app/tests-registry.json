@@ -47,6 +47,16 @@
     "name_en": "Go|NoGo - Runners"
   },
   {
+    "id": "GoNoGo_Figury",
+    "name": "GoNoGo_Figury",
+    "description": "Test hamowania reakcji (Go/No-Go) z figurami: kwadrat Go, trójkąt No-Go.",
+    "version": 1,
+    "path": "tests/GoNoGo_Figury/index.html",
+    "description_pl": "Test hamowania reakcji (Go/No-Go) z figurami: kwadrat Go, trójkąt No-Go.",
+    "description_en": "Reaction inhibition test (Go/No-Go) with figures: square Go, triangle No-Go.",
+    "name_en": "Go|NoGo - Figures"
+  },
+  {
     "id": "GoNoGoRunners_Hindi",
     "name": "GoNoGoRunners_Hindi",
     "description": "Specjalna wersja typowego testu Go/No-Go w języku Hindi (GoNoGoRunners_Hindi)",
