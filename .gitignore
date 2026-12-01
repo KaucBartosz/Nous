@@ -74,3 +74,5 @@ graphify-out/
 
 # Dane konta PENDING do testow E2E (lokalne, nie commitowac)
 tests/e2e/online-account.local.json
+vitest-report.json
+cov.txt

@@ -28,7 +28,7 @@
   },
   "keywords": [],
   "author": "KaucBartosz <112867979+KaucBartosz@users.noreply.github.com>",
-  "license": "ISC",
+  "license": "GPL-3.0-only",
   "type": "commonjs",
   "devDependencies": {
     "@firebase/rules-unit-testing": "^6.0.0",

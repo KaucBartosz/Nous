@@ -63,7 +63,7 @@ Możesz zgłaszać problemy z działaniem aplikacji w zakładce [Issues](https:/
 
 ---
 
-&copy; 2026 Nous. Wszelkie prawa zastrzeżone.
+&copy; 2026 Nous. Kod udostępniany na licencji GPL-3.0.
 
 ---
 
@@ -79,3 +79,10 @@ Poniższe komendy odtworzą środowisko deweloperskie i pozwolą zweryfikować z
 6. `npm run build:web` — generuje katalog `docs/app`. Źródłem prawdy jest `src/` i `web/`, a nie wygenerowany artefakt — nie edytuj `docs/app` ręcznie.
 7. `npm run dist -- --publish never` — suchy build instalatora bez publikacji wydania.
 8. Reguły Firestore znajdują się w `firestore.rules` i wymagają przeglądu przed każdym wdrożeniem.
+
+---
+
+## Licencja
+
+Kod źródłowy aplikacji Nous jest udostępniany na licencji
+[GNU General Public License v3.0](LICENSE).
